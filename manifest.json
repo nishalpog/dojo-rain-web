@@ -1,0 +1,25 @@
+{
+  "name": "Dojo Rain — Nishal vs Kai Mercer",
+  "short_name": "Dojo Rain",
+  "description": "2D wooden-dojo martial arts duel between Nishal and Kai Mercer.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#07090d",
+  "theme_color": "#07090d",
+  "icons": [
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
